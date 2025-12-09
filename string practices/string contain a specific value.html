@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+    let str = prompt("enter a paragraph!:");
+    let searched = prompt("enter the word to be counted");
+    let count = 0;
+    let sentence= str.split(" ");
+   for (let word of sentence){
+    if(word === searched){
+        count ++;
+    }
+   }
+   console.log("The word ",searched," repeated ", count,' times');
+   document.writeln("the string u entered :", str ,"<br>");
+   document.write("The word ",searched," repeated ", count,' times');
+</script>
+</body>
+</html>

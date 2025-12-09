@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let str =prompt("enter a string check its pallindrome or not");
+let rev = str.split("").reverse().join("");
+if( str == rev){
+ console.log(str,"is a palindrom :",rev);
+ document.writeln(str," is a palindrom :",rev);
+ 
+}
+else{
+    console.log(str,"not a palindrome:",rev);
+    document.writeln(str, " not a palindrome:",rev);
+}
+    </script>
+</body>
+</html>
