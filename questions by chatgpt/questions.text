@@ -1,0 +1,229 @@
+1️⃣ Longest Word Finder
+
+Task: Find the longest word from a sentence
+Input:
+
+"JavaScript is powerful and flexible"
+
+
+Output:
+
+"JavaScript"
+
+2️⃣ Word Count
+
+Task: Count total words in a sentence
+Input:
+
+"I love learning JavaScript"
+
+
+Output:
+
+4
+
+3️⃣ Shortest Word
+
+Task: Find the shortest word
+Input:
+
+"Code fast and smart"
+
+
+Output:
+
+"and"
+
+4️⃣ Character Count (No Spaces)
+
+Task: Count characters excluding spaces
+Input:
+
+"Hello World"
+
+
+Output:
+
+10
+
+5️⃣ Reverse Each Word
+
+Task: Reverse every word but keep order
+Input:
+
+"JavaScript Rocks"
+
+
+Output:
+
+"tpircSavaJ skcoR"
+
+🟢 BIG PROJECT — Amateur
+📌 Sentence Analyzer Tool
+
+Features:
+
+Total words
+
+Longest word
+
+Shortest word
+
+Character count (with & without spaces)
+
+Tech: HTML + JS
+Skills Used: split, loop, length, DOM
+
+🟡 LEVEL 2 — PRO (Thinking Required)
+
+Focus: map, filter, reduce, edge cases
+
+1️⃣ Longest Word Using reduce()
+
+Restriction: ❌ No loops
+Input:
+
+"Practice makes a developer perfect"
+
+2️⃣ Find All Longest Words
+
+Task: If multiple words have same max length, return all
+Input:
+
+"Code hard learn smart grow fast"
+
+
+Output:
+
+["learn", "smart"]
+
+3️⃣ Remove Duplicate Words
+
+Input:
+
+"learn code learn build code"
+
+
+Output:
+
+"learn code build"
+
+4️⃣ Capitalize First Letter of Each Word
+
+Input:
+
+"javascript is awesome"
+
+
+Output:
+
+"Javascript Is Awesome"
+
+5️⃣ Most Frequent Word
+
+Input:
+
+"js is good js is powerful js"
+
+
+Output:
+
+"js"
+
+🟡 BIG PROJECT — Pro
+📌 Smart Text Processor
+
+Features:
+
+Longest & shortest word
+
+Word frequency map
+
+Duplicate remover
+
+Title case converter
+
+Restriction:
+✔ Use map, filter, reduce
+❌ Avoid traditional loops where possible
+
+🔴 LEVEL 3 — LEGEND (Interview + Real World)
+
+Focus: performance, regex, chaining, clean code
+
+1️⃣ Longest Word (Ignore Punctuation)
+
+Input:
+
+"JavaScript, is powerful! Really powerful?"
+
+
+Output:
+
+"JavaScript"
+
+2️⃣ Sentence Compression
+
+Task:
+Convert
+
+"aaabbbccccdd"
+
+
+Into
+
+"a3b3c4d2"
+
+3️⃣ Find Palindrome Words
+
+Input:
+
+"madam racecar apple level"
+
+
+Output:
+
+["madam", "racecar", "level"]
+
+4️⃣ Second Longest Word
+
+Input:
+
+"frontend backend fullstack dev"
+
+
+Output:
+
+"frontend"
+
+5️⃣ Longest Word Per Sentence
+
+Input:
+
+"I love JS. JavaScript is powerful. MERN stack rocks."
+
+
+Output:
+
+["love", "JavaScript", "powerful"]
+
+🔴 BIG PROJECT — Legend
+📌 Advanced Text Intelligence Engine
+
+Features:
+
+Multi-sentence processing
+
+Ignore punctuation
+
+Longest/shortest/2nd longest word
+
+Frequency analysis
+
+Palindrome detection
+
+Clean UI
+
+Tech:
+HTML + CSS + JS
+Optional: localStorage

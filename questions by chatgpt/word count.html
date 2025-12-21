@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <input type="text" id="sentnce">
+        <button onclick="countofword()">click</button>
+        <!-- <input type="reset" name="" id=""> -->
+        <textarea name="" id="result"></textarea>
+    </form>
+
+    <script>
+     let countofword=()=>{
+        let sentnce=document.getElementById("sentnce").value;
+        let count =0;
+        let word=sentnce.split(" ");
+        for ( let words of word ){
+    count++;
+        }
+        document.getElementById("result").innerHTML=count;
+     }
+
+      
+    </script>
+</body>
+</html>

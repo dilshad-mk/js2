@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shortest Word Finder</title>
+</head>
+<body>
+
+    <input type="text" id="word" placeholder="Enter a sentence">
+    <button type="button" onclick="findShortest()">Click</button>
+    <textarea id="result"></textarea>
+
+    <script>
+        let findShortest = () => {
+            let sentence = document.getElementById("word").value.trim();
+            let words = sentence.split(" ");
+
+            let shortest = words[0];
+
+            for (let w of words) {
+                if (w.length < shortest.length) {
+                    shortest = w;
+                }
+            }
+
+            document.getElementById("result").value = shortest;
+        }
+    </script>
+
+</body>
+</html>
