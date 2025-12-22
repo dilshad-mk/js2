@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="sentence">
+    <button onclick="duplcate()">click</button>
+  <textarea name="" id="result"></textarea>
+
+
+
+    <script>
+
+function duplcate() {
+    let sentence = document.getElementById("sentence").value.trim();
+
+let words = sentence.split(/[,\s]+/);
+
+
+    let uniqueword = [];
+
+    for (let w of words) {
+        if (!uniqueword.includes(w)) {
+            uniqueword.push(w);
+        }
+    }
+
+    document.getElementById("result").value = uniqueword.join(' ');
+}
+
+    </script>
+</body>
+</html>

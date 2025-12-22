@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" name="" id="sentence">
+    <button onclick="totalwords()">Get total words</button>
+    <button onclick="logestword()">Get logest word</button>
+    <button onclick="shortestword()">Get shortest word</button>
+    <button onclick="charcount()">Get charector count</button>
+    <br>
+    <textarea name="" id="result" style="color: red;background-color: yellow; margin-top: 30px; width: 30%; height: 50px;">
+</textarea> 
+
+
+    <script>
+        function totalwords(){
+            let sentence =document.getElementById("sentence").value.trim();
+            let words=sentence.split(" ");
+            let count=0;
+            for(let w of words){
+                count ++;
+            }
+            document.getElementById("result").value=count;
+        }
+        function logestword(){
+            let sentence=document.getElementById("sentence").value.trim();
+            let splited=sentence.split(" ");
+            let longest="";
+            for (let w of splited){
+                if(w.length>longest.length){
+                    longest=w;
+                }
+            }
+            document.getElementById("result").value=longest;
+        }
+        function shortestword(){
+            let sentence=document.getElementById("sentence").value.trim();
+            let splited=sentence.split(" ");
+            let shortest=splited[0];
+            for(let w of splited){
+                if(w.length<shortest.length){
+                    shortest=w;
+                }
+            }
+            document.getElementById("result").value=shortest;
+        }
+        function charcount(){
+            let sentence=document.getElementById("sentence").value;
+            let charcountspce=sentence.length;
+            let charcountnospace=sentence.split(" ").join("").length;
+
+            document.getElementById("result").value="charector count without space:"+charcountnospace+  "\n" +"charector count with space:"+charcountspce;
+        }
+
+
+
+    </script>
+</body>
+</html>

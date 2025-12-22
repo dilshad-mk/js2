@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" name="" id="sentence">
+    <button onclick="maxlength()">click</button>
+    <textarea name="" id="result"></textarea>
+
+
+    <script>
+        function maxlength() {
+            let sentence = document.getElementById("sentence").value.trim();
+            if (sentence === "") return;
+
+            let words = sentence.split(" ");
+
+            let maxlen = words.reduce((acc, curr) => {
+
+                if (curr.length > acc[0].length) {
+                    return [curr];
+                }
+                else if (curr.length === acc[0].length) {
+                    acc.push(curr);
+                }
+
+                return acc;
+            }, [""]);
+
+
+            document.getElementById("result").value = maxlen;
+        }
+
+    </script>
+</body>
+
+</html>
